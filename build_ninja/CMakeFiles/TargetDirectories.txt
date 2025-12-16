@@ -1,0 +1,5 @@
+C:/Projects/QtKeyboard/build_ninja/CMakeFiles/keyboard.dir
+C:/Projects/QtKeyboard/build_ninja/CMakeFiles/edit_cache.dir
+C:/Projects/QtKeyboard/build_ninja/CMakeFiles/rebuild_cache.dir
+C:/Projects/QtKeyboard/build_ninja/CMakeFiles/keyboard_autogen_timestamp_deps.dir
+C:/Projects/QtKeyboard/build_ninja/CMakeFiles/keyboard_autogen.dir

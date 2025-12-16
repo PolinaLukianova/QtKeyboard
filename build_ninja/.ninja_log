@@ -1,0 +1,12 @@
+# ninja log v7
+23	591	7875524094893317	keyboard_autogen/timestamp	34a7833947f9c6ef
+23	591	7875524094893317	keyboard_autogen/mocs_compilation.cpp	34a7833947f9c6ef
+23	591	7875524094893317	C:/Projects/QtKeyboard/build_ninja/keyboard_autogen/timestamp	34a7833947f9c6ef
+23	591	7875524094893317	C:/Projects/QtKeyboard/build_ninja/keyboard_autogen/mocs_compilation.cpp	34a7833947f9c6ef
+642	905	7875524097221634	CMakeFiles/keyboard.dir/keyboard_autogen/mocs_compilation.cpp.obj	7c80ffcedb3d24b8
+700	9691	7875524097810069	CMakeFiles/keyboard.dir/src/keyboard_data.cpp.obj	89ad3163b4c1d845
+684	49469	7875524097640498	CMakeFiles/keyboard.dir/src/keyboard_button.cpp.obj	d27fe8b37806b3
+669	49511	7875524097500882	CMakeFiles/keyboard.dir/src/keyboard.cpp.obj	39edd9b9016f52d1
+657	49513	7875524097371298	CMakeFiles/keyboard.dir/src/main.cpp.obj	9e925461c80d9024
+717	49516	7875524097989585	CMakeFiles/keyboard.dir/src/keyboard_window.cpp.obj	4da1487cd75b2a31
+49516	50166	7875524585953402	keyboard.exe	194ff8bdfa055599
