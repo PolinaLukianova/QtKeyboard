@@ -3,7 +3,7 @@
 #include <cstddef>
 
 #include <QKeyEvent>
-#include <QLineEdit>
+#include <QTextEdit>
 #include <QWidget>
 
 #include "keyboard.hpp"
@@ -11,7 +11,7 @@
 namespace biv {
 	class KeyBoardWindow : public QWidget {
 		private:
-			QLineEdit* display;
+			QTextEdit* display;
 			KeyBoard* keyboard;
 
 		public:
@@ -19,5 +19,6 @@ namespace biv {
 			
 		protected:
 			void keyPressEvent(QKeyEvent* event) override;
+			void keyReleaseEvent(QKeyEvent* event) override;
 	};
 }

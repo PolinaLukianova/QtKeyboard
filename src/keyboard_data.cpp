@@ -31,10 +31,14 @@ std::vector<KeyData> KeyBoardData::get_line4() const {
 }
 
 bool KeyBoardData::is_key_allowed(const int code) const noexcept {
+	if (code == 13 || code == 32 || code == 9) {
+		return true;
+	}
+
 	if (code < 65) {
 		return false;
 	}
-	
+
 	if (code > 90) {
 		static const int russian_addition[] = {186, 188, 190, 192, 219, 221, 222};
 		for (const int value: russian_addition) {
@@ -46,4 +50,8 @@ bool KeyBoardData::is_key_allowed(const int code) const noexcept {
 	}
 	
 	return true;
+}
+
+const std::vector<KeyData>& KeyBoardData::get_all_keys() {
+	return KEYS;
 }

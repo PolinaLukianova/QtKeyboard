@@ -16,5 +16,7 @@ namespace biv {
 			std::vector<KeyData> get_line4() const;
 			
 			bool is_key_allowed(const int code) const noexcept;
+			
+			static const std::vector<KeyData>& get_all_keys();
 	};
 }

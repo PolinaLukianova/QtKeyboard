@@ -8,7 +8,9 @@
 
 namespace biv {
 	class KeyBoardButton : public QPushButton {
-		public:
-			KeyBoardButton(const QString& text = "", QWidget* parent = nullptr);
+    Q_OBJECT
+
+	public:
+		explicit KeyBoardButton(const QString& text = "", QWidget* parent = nullptr);
 	};
 }
